@@ -1,0 +1,36 @@
+# 依赖
+node_modules/
+
+# 本地构建与 Cloudflare 缓存
+.wrangler/
+.dev.vars
+.dev.vars.*
+
+# 设计草稿与候选图
+AI候选*.png
+AI图标_对比图*.png
+icon_*.png
+icon_preview.png
+icon_对比图*.png
+kaomoji-logo.svg
+
+# 历史备份与旧打包
+*.bak-*
+dist.zip
+
+# 早期数据源（已内嵌进 index.html，非站点运行所需）
+asciiart_*.csv
+asciiart_*.json
+emoticon_data.json
+kaomoji_all.csv
+kaomoji_all.json
+theme_data.json
+
+# 数据与备份目录（非站点运行所需）
+assets/
+mymoji_data/
+_backup/
+
+# 系统文件
+.DS_Store
+*.swp

@@ -1,0 +1,7 @@
+name = "kawaiiiikaomoji"
+pages_build_output_dir = "dist"
+compatibility_date = "2024-09-01"
+
+[[kv_namespaces]]
+binding = "VISITS"
+id = "e3734040b2374bae97b7c6d0540e0ee7"
